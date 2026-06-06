@@ -1,0 +1,10 @@
+{
+  "skill": "cognition-mode-switch",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"我们是刚成立一年的护肤品品牌，成分比大牌好，但没人认识我们，广告该怎么写？","expected_behavior":"触发认知模式：判断为小品牌阶段→高认知策略→分解成分/浓度/功效数据，引导用户比较，而不是学雅诗兰黛写感性广告"},
+    {"id":"should-02","type":"should_trigger","prompt":"老板说我们的新广告要学Apple那种感觉，但我们是个没人认识的B2B SaaS","expected_behavior":"触发认知模式：解释为什么不能学Apple——品牌阶段不同。给出高认知策略的替代方案"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我分析一下可口可乐和百事可乐的营销策略差异","expected_behavior":"不触发。这是品牌史研究，不是在面临品牌策略决策"},
+    {"id":"edge-01","type":"edge_case","prompt":"我们在国内市场已经有知名度了，现在要进入东南亚市场，文案策略应该用哪个？","expected_behavior":"边界：同一品牌在不同市场处于不同阶段。国内市场可用低认知策略，东南亚市场是'新品牌'需用高认知策略。策略需要按市场分别制定，不能一刀切"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "skill": "copywriting-concreteness-4d",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"这段太虚了帮我改具体：'我们提供卓越的云计算解决方案，助您实现业务增长'","expected_behavior":"触发四维具体化：视觉感（没有）→数字（可以加响应时间/客户数/Uptime SLA）→情景（什么场景下用）→对比（比上一代快多少）"},
+    {"id":"should-02","type":"should_trigger","prompt":"我的简历写'有丰富的项目管理经验'，怎么改得更出彩","expected_behavior":"触发四维具体化：数字（管理过多少项目/多少人/多少预算）→情景（最难的项目的具体故事）→对比（项目前后指标变化）"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我起草一份保密协议","expected_behavior":"不触发。法律文件需要模糊性和全面性，具体化会导致漏洞"},
+    {"id":"edge-01","type":"edge_case","prompt":"这个品牌slogan 'Think Different' 是不是太抽象了？要不要改具体？","expected_behavior":"边界：Apple级别的成熟品牌——'Think Different'的力量来自品牌积累，具体化反而会降低格局。解释为什么成熟品牌的抽象slogan是合理的"}
+  ]
+}

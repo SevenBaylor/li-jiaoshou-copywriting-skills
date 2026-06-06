@@ -1,0 +1,10 @@
+{
+  "skill": "ladder-theory",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"我的产品用了316医用不锈钢，但是写出来就是'优质不锈钢材质'，怎么写出差异化？","expected_behavior":"触发梯子理论：先确认L1属性（316医用不锈钢），然后逐级爬L2→L3→L4"},
+    {"id":"should-02","type":"should_trigger","prompt":"我们的矿泉水和农夫山泉成分一样都是H₂O，怎么写文案？","expected_behavior":"触发梯子理论：同质化L1，需要在L3/L4找差异化——农夫山泉爬'天然'梯子，你可以爬不同的价值观梯子"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我写一首关于水的诗","expected_behavior":"不触发。诗歌创作不需要文案策略框架"},
+    {"id":"edge-01","type":"edge_case","prompt":"我们是卖螺丝的B2B企业，客户只关心规格和价格，梯子理论有用吗？","expected_behavior":"边界：B2B标准化零部件可能L3/L4空间有限，但可以尝试'可靠性→减少停产风险→让采购经理不被老板骂'的B2B梯子路径"}
+  ]
+}

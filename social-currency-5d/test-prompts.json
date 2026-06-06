@@ -1,0 +1,10 @@
+{
+  "skill": "social-currency-5d",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"我们写了一篇行业白皮书，发出去根本没人转发，怎么改？","expected_behavior":"触发社交币5维度评分：重点看'帮助别人'（白皮书要能有马上可用的takeaway）和'塑造形象'（转发让我看起来专业）"},
+    {"id":"should-02","type":"should_trigger","prompt":"竞品的这篇公众号文章10w+了，帮我分析为什么火","expected_behavior":"触发社交币逆向拆解：逐项分析竞品文章中了哪几种社交币，给出可复用的洞察"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我在百度投5000块钱的SEM广告","expected_behavior":"不触发。付费投放是买流量，不是靠社交币自然传播"},
+    {"id":"edge-01","type":"edge_case","prompt":"我们是做殡葬服务的，怎么用社交币让人转发？","expected_behavior":"边界：品类天然不适合轻松分享。应诚实判断'这个品类不适合追求社交传播'，建议转向SEO/口碑等其他渠道——社交币不是万能"}
+  ]
+}

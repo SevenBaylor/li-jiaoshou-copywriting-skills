@@ -1,0 +1,10 @@
+{
+  "skill": "anti-self-indulgence-checklist",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"我总感觉这段文案不对但又说不上来：'赋能教育数字化转型，构建智慧学习新生态'","expected_behavior":"触发6种自嗨诊断：命中类型1（知识陷阱：'数字化转型'是行业术语）+ 类型3（内容空洞）+ 类型5（与用户无关：老师关心的是批卷子快点）"},
+    {"id":"should-02","type":"should_trigger","prompt":"用户说看不懂我们的产品页，帮我诊断一下","expected_behavior":"触发自嗨诊断：逐条过6关，定位具体问题"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我写一段产品介绍","expected_behavior":"不直接触发自嗨检查。这是从0写文案，不是诊断已有文案。应该先触发ladder-theory或concreteness-4d"},
+    {"id":"edge-01","type":"edge_case","prompt":"我们是一家人工智能公司，目标客户是CTO，用'神经网络'和'transformer'算不算知识陷阱？","expected_behavior":"边界：B2B专业受众下知识陷阱判断标准不同。CTO理应理解这些术语。需要区分'受众专业水平'和'知识陷阱'——问'目标受众日常工作中使用这些词吗？'来判断"}
+  ]
+}

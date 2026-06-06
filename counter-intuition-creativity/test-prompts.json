@@ -1,0 +1,10 @@
+{
+  "skill": "counter-intuition-creativity",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"我们是一家做了20年的家族豆腐坊，想让人记住但觉得没什么特别的","expected_behavior":"触发违背直觉法：挖掘20年历史中的意外事实（如'20年来每天凌晨2点起床，老板的右手比左手粗'→找到违背直觉的具体事实）"},
+    {"id":"should-02","type":"should_trigger","prompt":"这篇文章的标题太平了帮我想一个吸引人的","expected_behavior":"触发违背直觉法：从文章内容中找事实与预期的落差→用6种手法之一包装"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我想一个能骗到人点击的标题党","expected_behavior":"不触发或警告：违背直觉≠标题党。标题党是事实不支撑的夸大，违背直觉是事实本身就出人意料"},
+    {"id":"edge-01","type":"edge_case","prompt":"我们是做心脏支架的医疗器械公司，能用'违背直觉'做营销吗？","expected_behavior":"边界：医疗领域受严格监管，'违背直觉'的表述可能构成误导。应该在合规框架内找确实存在的意外事实（如'做完手术第二天就能下地走路'），而非制造噱头"}
+  ]
+}

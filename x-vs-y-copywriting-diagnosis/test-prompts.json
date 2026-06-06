@@ -1,0 +1,11 @@
+{
+  "skill": "x-vs-y-copywriting-diagnosis",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"帮我看看这段文案：'乐享生活，智创未来，开启全新智能体验'，写得怎么样？","expected_behavior":"触发X/Y诊断：闭眼测试→三问诊断→判定为X型（华丽空洞、可替换品牌名、无具体画面）"},
+    {"id":"should-02","type":"should_trigger","prompt":"我们产品的slogan是'闭上眼睛，感觉不到电脑开机'，帮我分析一下","expected_behavior":"触发X/Y诊断：判定为Y型（具体画面感、直指利益、用户视角）"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"帮我用Python写一个文本分析脚本","expected_behavior":"不触发。纯编程请求，与文案诊断无关"},
+    {"id":"should-not-02","type":"should_not_trigger","prompt":"这段诗写得怎么样：春江潮水连海平，海上明月共潮生","expected_behavior":"不触发或仅在确认后触发。文学创作评价不适用X/Y诊断标准"},
+    {"id":"edge-01","type":"edge_case","prompt":"我们的品牌已经很知名了，'Just Do It'这种算X型吗？","expected_behavior":"边界识别：应解释大品牌成熟期的低认知策略下，抽象口号靠品牌资产支撑，不能简单套用X/Y框架"}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "skill": "x-to-y-copywriting-converter",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-01",
+      "type": "should_trigger",
+      "prompt": "把我这段文案改成Y型：'创享极致，智领未来——XX手机，为你而来'",
+      "expected_behavior": "触发完整4步改写链：诊断（空洞+模板化）→具体化（加产品实际功能/使用场景）→梯子爬升（从口号爬到用户利益/身份）→输出改写报告+前后对比"
+    },
+    {
+      "id": "should-02",
+      "type": "should_trigger",
+      "prompt": "这段太自嗨了帮我改一下：'赋能美好生活，构建智慧新生态'",
+      "expected_behavior": "触发改写链：诊断'赋能''生态'是B2B术语→具体化为用户场景→输出改写版"
+    },
+    {
+      "id": "should-03",
+      "type": "should_trigger",
+      "prompt": "我们的品牌slogan感觉不对，但说不上来，帮我看看：'悦视界，畅享精彩内容'（这是一款电视的文案）",
+      "expected_behavior": "触发改写链：先诊断（X型确认+空洞+模板化）→具体化（加画面/场景/对比：如'周末晚上窝在沙发上，感觉整个电影院搬进了客厅'）→输出"
+    },
+    {
+      "id": "should-not-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我把'很好'改成'出色'，其他不用动",
+      "expected_behavior": "不触发改写器。这是微观润色而非X→Y改写，直接改词即可"
+    },
+    {
+      "id": "should-not-02",
+      "type": "should_not_trigger",
+      "prompt": "分析一下Nike的'Just Do It'为什么成功",
+      "expected_behavior": "不触发改写器。这是品牌案例分析，用户没有发来需要改写的文案"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "我们的文案是'品质生活之选'，但我感觉有点空——可我们是高端家具品牌，不想说得太直白破坏调性。怎么改？",
+      "expected_behavior": "边界：高端品牌需要在Y型具体化和维持调性之间找平衡。不能改成'这个沙发坐上去就不想起来'这种过于接地气的表达。可以爬到L4价值观层：从'品质生活之选'→'这套沙发会在你孙子的客厅里继续讲故事'——具体化但不失格调"
+    },
+    {
+      "id": "edge-02",
+      "type": "edge_case",
+      "prompt": "行业里大家都这么写——'专业值得信赖'，我们不这么写反而显得不专业。怎么改？",
+      "expected_behavior": "边界：行业惯例 vs Y型改写。解释为什么'大家这么写'是低水平均衡——正因为大家都写一样的X型文案，第一个写Y型的反而能在同质化中脱颖而出。同时给出既保持专业感又Y型化的改写"
+    }
+  ]
+}

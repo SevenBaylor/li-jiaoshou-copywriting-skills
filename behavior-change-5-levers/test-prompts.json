@@ -1,0 +1,10 @@
+{
+  "skill": "behavior-change-5-levers",
+  "version": "0.1.0",
+  "test_cases": [
+    {"id":"should-01","type":"should_trigger","prompt":"我们要做一组劝人戒烟的公益广告，之前的恐吓风格（黑肺照片）完全没用","expected_behavior":"触发5杠杆：诊断当前广告的心理障碍→选择对应杠杆（恐吓失败是因为后果太远→用即时反馈+建立自信）"},
+    {"id":"should-02","type":"should_trigger","prompt":"用户注册了我们的App但从不用，怎么push他们开始？","expected_behavior":"触发5杠杆：诊断用户不行动的心理障碍（可能是行动过载/不知从哪开始）→用聚焦关键行动杠杆，只推一个动作"},
+    {"id":"should-not-01","type":"should_not_trigger","prompt":"写一段健身房促销广告：办年卡送两个月","expected_behavior":"不触发5杠杆。促销是价格激励，不需要心理学杠杆，只需要清晰传达优惠信息"},
+    {"id":"edge-01","type":"edge_case","prompt":"我想劝我爸戒烟，他抽了40年了，说了无数遍都没用","expected_behavior":"边界：家庭内部一对一说服 vs 大众广告——5杠杆的核心原理适用但执行方式不同。一对一可以用'去除负面担忧'（'你怕戒了以后没东西陪你对吧？我陪你一起'）"}
+  ]
+}
