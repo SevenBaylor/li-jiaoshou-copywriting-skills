@@ -2,7 +2,7 @@
 
 9 个文案方法论 Agent Skills，蒸馏自《李叫兽精选集：文案不是文字》。
 
-使用 [book2skill] + [darwin-skill] 蒸馏并优化。
+使用 [book2skill](https://github.com/kangarooking/cangjie-skill) + [darwin-skill](https://github.com/alchaincyf/darwin-skill) 蒸馏并优化。
 
 ## 安装
 
@@ -30,8 +30,8 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 ## 来源
 
 - 原书：《李叫兽精选集：文案不是文字》李叫兽
-- 蒸馏工具：[cangjie-skill ]
-- 优化工具：[darwin-skill]
+- 蒸馏工具：[cangjie-skill](https://github.com/kangarooking/cangjie-skill)
+- 优化工具：[darwin-skill](https://github.com/alchaincyf/darwin-skill)
 - 蒸馏时间：2026-06-06
 - 通过率：9/15 候选（53%）通过 RIA-TV++ 三重验证
 
@@ -39,9 +39,9 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 这些 skill 属于 cangjie-skill 生态——把一本高价值书蒸馏成一组可独立调用的 Agent Skills。
 
-- [nuwa-skill] — 蒸馏人
-- [cangjie-skill]— 蒸馏书
-- [darwin-skill] — 进化 skill
+- [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) — 蒸馏人
+- [cangjie-skill](https://github.com/kangarooking/cangjie-skill) — 蒸馏书
+- [darwin-skill](https://github.com/alchaincyf/darwin-skill) — 进化 skill
 
 ## License
 
