@@ -30,7 +30,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 ## 来源
 
 - 原书：《李叫兽精选集：文案不是文字》李叫兽
-- 蒸馏工具：[cangjie-skill )]
+- 蒸馏工具：[cangjie-skill ]
 - 优化工具：[darwin-skill]
 - 蒸馏时间：2026-06-06
 - 通过率：9/15 候选（53%）通过 RIA-TV++ 三重验证
