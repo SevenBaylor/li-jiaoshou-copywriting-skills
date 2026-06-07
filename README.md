@@ -18,25 +18,31 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 ## 总览
 
 ```
-写文案前              写文案中              写完后
-┌──────────┐      ┌──────────┐      ┌──────────┐
-│ 策略层    │  →   │ 写作层    │  →   │ 诊断层    │
-│ s08 认知  │      │ s02 梯子  │      │ s01 X/Y  │
-│ s07 行为  │      │ s05 具体  │      │ s03 自嗨  │
-│          │      │ s06 创意  │      │ s09 改写  │
-└──────────┘      └──────────┘      └──────────┘
-                                        ↓
-                                   ┌──────────┐
-                                   │ 传播层    │
-                                   │ s04 社交  │
-                                   └──────────┘
+  写文案前              写文案中              写完后
+┌────────────┐    ┌────────────┐    ┌────────────┐
+│  策略层     │ →  │  写作层     │ →  │  诊断层     │
+│            │    │            │    │            │
+│ 认知模式    │    │  梯子理论   │    │  X/Y 诊断   │
+│ 行为杠杆    │    │  具体化四维 │    │  自嗨检查   │
+│            │    │  违背直觉   │    │  X→Y 改写   │
+└────────────┘    └────────────┘    └────────────┘
+                                         ↓
+                                  ┌────────────┐
+                                  │  传播层     │
+                                  │  社交币5维  │
+                                  └────────────┘
+
+策略层: `cognition-mode-switch` `behavior-change-5-levers`
+写作层: `ladder-theory` `copywriting-concreteness-4d` `counter-intuition-creativity`
+诊断层: `x-vs-y-copywriting-diagnosis` `anti-self-indulgence-checklist` `x-to-y-copywriting-converter`
+传播层: `social-currency-5d`
 ```
 
 ---
 
 ## Skill 详解
 
-### s01 — X 型 vs Y 型文案诊断
+### `x-vs-y-copywriting-diagnosis` — X 型 vs Y 型文案诊断
 
 **做什么**：判断一段文案是 X 型（自嗨式华丽空洞）还是 Y 型（用户视角具体有效）。
 
@@ -56,11 +62,11 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 - "这个 slogan 是不是太虚了"
 - "帮我分析一下竞品这段文案为什么无效"
 
-**限制**：这个 skill 只做判断，不做改写。确诊 X 型后，如果需要改，用 s09（X→Y 改写器）。
+**限制**：这个 skill 只做判断，不做改写。确诊 X 型后，如果需要改，用 `x-to-y-copywriting-converter`（X→Y 改写器）。
 
 ---
 
-### s02 — 梯子理论
+### `ladder-theory` — 梯子理论
 
 **做什么**：将产品卖点从"属性层"逐级爬到"价值观层"，让文案从"报参数"变成"打动人"。四级梯子：属性 → 利益 → 心理利益 → 价值观。
 
@@ -92,7 +98,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 ---
 
-### s03 — 6 种自嗨类型清单
+### `anti-self-indulgence-checklist` — 6 种自嗨类型清单
 
 **做什么**：用 6 种具体的自嗨类型，逐条诊断文案的问题，给出精准的问题定位而非笼统的"写得不好"。
 
@@ -120,11 +126,11 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 - "用户说看不懂我们的产品介绍，问题出在哪"
 - "写完初稿了，帮我过一遍自嗨检查"
 
-**限制**：这是一个诊断工具，不负责改写。确诊后如果需要修改，用 s09（改写器）或 s05（具体化四维）。
+**限制**：这是一个诊断工具，不负责改写。确诊后如果需要修改，用 `x-to-y-copywriting-converter`（改写器）或 `copywriting-concreteness-4d`（具体化四维）。
 
 ---
 
-### s04 — 社交币 5 维度
+### `social-currency-5d` — 社交币 5 维度
 
 **做什么**：判断内容是否具有自然传播力。用户转发内容不是因为"内容好"，而是因为内容帮他们完成了社交任务。5 种社交币对应 5 种社交需求。
 
@@ -157,7 +163,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 ---
 
-### s05 — 文案具体化四维
+### `copywriting-concreteness-4d` — 文案具体化四维
 
 **做什么**：把抽象、空洞、模糊的表达，从四个维度改写成用户可以感知、可以记住、可以转述的具体表达。
 
@@ -193,7 +199,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 ---
 
-### s06 — 违背直觉创意法
+### `counter-intuition-creativity` — 违背直觉创意法
 
 **做什么**：从产品/品牌/创始人的信息中，找到违背用户第一直觉的那个点，把它作为创意的原点。创意不是"想一个巧妙的比喻"，而是"找到事实与预期之间落差最大的地方"。
 
@@ -227,7 +233,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 ---
 
-### s07 — 改变行为 5 心理杠杆
+### `behavior-change-5-levers` — 改变行为 5 心理杠杆
 
 **做什么**：当文案的目标是改变用户行为（戒烟、健身、购买决策、产品使用习惯等），用 5 种心理学杠杆突破"知道该做但就是不做"的鸿沟。恐吓和说教无效，因为障碍不在认知层，在心理层。
 
@@ -259,7 +265,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 ---
 
-### s08 — 低认知 vs 高认知模式切换
+### `cognition-mode-switch` — 低认知 vs 高认知模式切换
 
 **做什么**：根据品牌所处阶段（无人知晓 vs 家喻户晓），判断应该用"高认知策略"（分解属性，用事实说服）还是"低认知策略"（感性印象，靠品牌资产）来做文案。
 
@@ -301,7 +307,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 ---
 
-### s09 — X 型 → Y 型改写器
+### `x-to-y-copywriting-converter` — X 型 → Y 型改写器
 
 **做什么**：将 X 型文案（自嗨、空洞、无效）端到端改写成 Y 型文案（用户视角、具体、有效）。这是 4 个 skill 的封装——诊断病灶 → 四维具体化 → 梯子爬升 → 自检输出。
 
@@ -319,7 +325,7 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 
 **什么时候用**：
 - 直接说"帮我把这段改成 Y 型"
-- 用 s01（X/Y 诊断）确认了文案是 X 型后，自然需要改写的下一步
+- 用 `x-vs-y-copywriting-diagnosis`（X/Y 诊断）确认了文案是 X 型后，自然需要改写的下一步
 - 文案写完了但感觉"不够打动人"——可能是卡在 L1/L2，没有爬到 L3/L4
 - 老板/客户反馈"这文案没有感觉"——模糊反馈需要系统化改写而非瞎猜
 
@@ -344,42 +350,42 @@ cp -r li-jiaoshou-copywriting-skills/* ~/.claude/skills/
 ### 写一条新文案（完整流程）
 
 ```
-s08 认知模式 → s02 梯子理论 → s05 具体化四维 → s03 自嗨检查
+`cognition-mode-switch` 认知模式 → `ladder-theory` 梯子理论 → `copywriting-concreteness-4d` 具体化四维 → `anti-self-indulgence-checklist` 自嗨检查
 （策略判断）   （内容深度）    （表达落地）     （完工检查）
 ```
 
-如果写的是传播向内容，在 s02 之后加上 s04（社交币）+ s06（违背直觉创意）。
+如果写的是传播向内容，在 `ladder-theory` 之后加上 `social-currency-5d`（社交币）+ `counter-intuition-creativity`（违背直觉创意）。
 
 ### 诊断一条已有文案
 
 ```
-s01 X/Y 诊断 → s03 自嗨检查 → s09 改写器（如需改写）
+`x-vs-y-copywriting-diagnosis` X/Y 诊断 → `anti-self-indulgence-checklist` 自嗨检查 → `x-to-y-copywriting-converter` 改写器（如需改写）
 ```
 
 ### 小品牌从 0 到 1 写第一版文案
 
 ```
-s08 认知模式（确认为小品牌）
-  → s02 梯子理论（高认知策略，从 L1 开始爬）
-    → s05 具体化四维（分解属性 + 数据 + 对比）
-      → s03 自嗨检查（完工确认）
+`cognition-mode-switch` 认知模式（确认为小品牌）
+  → `ladder-theory` 梯子理论（高认知策略，从 L1 开始爬）
+    → `copywriting-concreteness-4d` 具体化四维（分解属性 + 数据 + 对比）
+      → `anti-self-indulgence-checklist` 自嗨检查（完工确认）
 ```
 
 ### 大品牌日常文案
 
 ```
-s08 认知模式（确认为成熟品牌）
-  → s02 梯子理论（低认知策略，直接从 L3/L4 起）
-    → s06 违背直觉创意（找 hook）
-      → s04 社交币（确保传播力）
+`cognition-mode-switch` 认知模式（确认为成熟品牌）
+  → `ladder-theory` 梯子理论（低认知策略，直接从 L3/L4 起）
+    → `counter-intuition-creativity` 违背直觉创意（找 hook）
+      → `social-currency-5d` 社交币（确保传播力）
 ```
 
 ### 行为改变类广告（公益/健康/用户激活）
 
 ```
-s07 行为改变杠杆（诊断心理障碍）
+`behavior-change-5-levers` 行为改变杠杆（诊断心理障碍）
   → 选 1-2 个杠杆
-    → s05 具体化四维（写成具体文案）
+    → `copywriting-concreteness-4d` 具体化四维（写成具体文案）
 ```
 
 ---
@@ -389,9 +395,9 @@ s07 行为改变杠杆（诊断心理障碍）
 **Q: 9 个 skill 太多，不知道该用哪个？**
 
 A: 最简单的判断——你手上有没有现成的文案？
-- **有文案** → s01（诊断类型）→ 如果是 X 型 → s09（改写）
-- **没文案，要新写** → s08（判断品牌阶段）→ s02（梯子理论）
-- **写完了想检查** → s03（自嗨检查）
+- **有文案** → `x-vs-y-copywriting-diagnosis`（诊断类型）→ 如果是 X 型 → `x-to-y-copywriting-converter`（改写）
+- **没文案，要新写** → `cognition-mode-switch`（判断品牌阶段）→ `ladder-theory`（梯子理论）
+- **写完了想检查** → `anti-self-indulgence-checklist`（自嗨检查）
 
 **Q: 每次都要全部用一遍吗？**
 
@@ -403,7 +409,7 @@ A: 核心方法论（X/Y 诊断、具体化四维、梯子理论）可以迁移�
 
 **Q: B2B 能用吗？**
 
-A: 大部分能，但需要注意调整。B2B 场景下"知识陷阱"的门槛不同（受众有专业知识），社交币的权重不同（帮助别人和塑造形象远重要于谈资）。s08（认知模式）和 s02（梯子理论）在 B2B 中尤其适用。
+A: 大部分能，但需要注意调整。B2B 场景下"知识陷阱"的门槛不同（受众有专业知识），社交币的权重不同（帮助别人和塑造形象远重要于谈资）。`cognition-mode-switch`（认知模式）和 `ladder-theory`（梯子理论）在 B2B 中尤其适用。
 
 ## License
 
